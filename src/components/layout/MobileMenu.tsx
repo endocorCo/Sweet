@@ -50,7 +50,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
               style={{ transitionDelay: open ? `${60 + i * 40}ms` : "0ms" }}
             >
               <Link href={l.href} onClick={onClose} className="flex items-baseline justify-between py-3">
-                <span className={cx("display text-[52px] sm:text-6xl", isActive(pathname, l.href) ? "text-lime" : "text-bone")}>{l.label}</span>
+                <span className={cx("display min-w-0 break-words text-[clamp(34px,11vw,52px)] sm:text-6xl", isActive(pathname, l.href) ? "text-lime" : "text-bone")}>{l.label}</span>
                 <span className="meta text-smoke">{String(i + 1).padStart(2, "0")}</span>
               </Link>
             </li>

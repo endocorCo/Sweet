@@ -51,6 +51,7 @@
     font-family: var(--font-sans);
     font-stretch: 100%;
     min-height: 100svh;
+    overflow-x: clip;
   }
   ::selection {
     background: var(--color-lime);
