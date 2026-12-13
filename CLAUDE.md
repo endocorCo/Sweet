@@ -33,6 +33,7 @@ npm run export     # versión estática en /out
 ### Catálogo de demostración
 - El catálogo es ficticio y debe seguir marcado como demostración: barra de anuncio (`AnnouncementBar`), footer, FAQ y About ya lo dicen. No quites esos avisos.
 - Productos, precios e inventario nuevos también son de demo. Pagos: proveedor en `src/lib/payments`. Con `NEXT_PUBLIC_PAYMENT_PROVIDER=mercadopago` y `MERCADOPAGO_ACCESS_TOKEN` (variables de Vercel, nunca en el código) se cobra de verdad con Mercado Pago Checkout Pro vía `src/app/api/checkout/route.ts`, que recalcula precios y stock en el servidor. Sin esas variables el checkout queda en modo `demo`.
+- Inventario y pedidos: Redis (Upstash, variables `KV_REST_API_URL` y `KV_REST_API_TOKEN`). La cantidad inicial de cada producto es `stock` / `sizes[].stock` en `products.ts`; `src/lib/inventory.ts` guarda las piezas que quedan y las descuenta cuando el webhook `src/app/api/mercadopago/webhook` recibe un pago aprobado. Cambiar el número en `products.ts` resurte (reinicia el inventario en vivo a ese número). Los pedidos se guardan en `src/lib/orders.ts` y se ven en `/admin` (contraseña `ADMIN_PASSWORD`).
 - Las imágenes vienen de Unsplash (`images.unsplash.com/photo-<id>`) mediante el helper `u()` de cada archivo en `src/data` y el loader `src/lib/image-loader.ts`. Verifica que cualquier URL nueva responda 200.
 
 ## Estructura

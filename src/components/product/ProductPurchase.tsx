@@ -79,6 +79,7 @@ export function ProductPurchase({ product }: { product: Product }) {
         >
           <span className={cx("h-1.5 w-1.5", status === "sold_out" ? "bg-danger" : status === "low_stock" ? "bg-lime animate-pulse" : "bg-mafia")} />
           {AVAILABILITY_LABEL[status]}
+          {status !== "sold_out" && !needsSize && <span className="text-smoke">· {totalStock(product)} disponibles</span>}
         </span>
       </div>
 

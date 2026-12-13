@@ -6,6 +6,9 @@ import { formatDate } from "@/lib/format";
 import { ProductCard } from "@/components/product/ProductCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
+/** Las existencias se refrescan cada minuto (y al instante cuando se aprueba un pago). */
+export const revalidate = 60;
+
 export const metadata: Metadata = {
   title: "Novedades",
   description: "Últimos lanzamientos de SWEET MAFIA.",

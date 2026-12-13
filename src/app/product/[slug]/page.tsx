@@ -11,6 +11,9 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Tag } from "@/components/ui/Tag";
 import { formatDate } from "@/lib/format";
 
+/** Las existencias se refrescan cada minuto (y al instante cuando se aprueba un pago). */
+export const revalidate = 60;
+
 type Params = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {

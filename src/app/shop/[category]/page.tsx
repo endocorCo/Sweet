@@ -5,6 +5,9 @@ import { CatalogView } from "@/components/shop/CatalogView";
 import { CatalogSkeleton } from "@/components/shop/CatalogSkeleton";
 import { getAllProducts, getCategories, getCategory } from "@/lib/repositories/products";
 
+/** Las existencias se refrescan cada minuto (y al instante cuando se aprueba un pago). */
+export const revalidate = 60;
+
 type Params = { params: Promise<{ category: string }> };
 
 export async function generateStaticParams() {
