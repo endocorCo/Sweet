@@ -1129,7 +1129,7 @@ export const products: Product[] = [
     name: "Llavero Labubu para celular",
     shortName: "Llavero Labubu",
     brand: "Pop Mart",
-    category: "accesorios",
+    category: "zona-target",
     price: 350,
     tag: "BEST SELLER",
     releasedAt: "2026-12-12",
