@@ -22,16 +22,7 @@ export async function getProductsByCategory(category: CategorySlug): Promise<Pro
 }
 
 /** Orden curado para la home: mezcla categorías para que la cuadrícula respire. */
-const FEATURED_ORDER = [
-  "air-jordan-1-retro-high-og-bred-toe",
-  "sweet-mafia-heavyweight-hoodie-ash",
-  "bearbrick-gold-hoops-400-set",
-  "nike-dunk-low-panda",
-  "bape-camo-daypack",
-  "essentials-pullover-hoodie-wood",
-  "new-era-59fifty-black-on-black",
-  "sweet-mafia-studio-runner-olive",
-];
+const FEATURED_ORDER: string[] = [];
 
 export async function getFeaturedProducts(limit = 8): Promise<Product[]> {
   const ordered = FEATURED_ORDER.map((s) => products.find((p) => p.slug === s)).filter((p): p is Product => Boolean(p));

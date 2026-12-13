@@ -8,6 +8,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 type DropWithProducts = Drop & { products: Product[] };
 
 export function LatestDrops({ drops }: { drops: DropWithProducts[] }) {
+  if (drops.length === 0) return null;
   const [lead, ...rest] = drops;
   return (
     <section className="mx-auto max-w-[1680px] px-4 pt-20 sm:px-6 md:pt-28 lg:px-10">

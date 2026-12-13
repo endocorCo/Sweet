@@ -20,8 +20,8 @@ export function Hero() {
             className="animate-[fade-up_1.2s_var(--ease-out-expo)_both] object-cover object-[50%_30%]"
           />
           <div className="absolute left-4 top-4 flex items-center gap-3 sm:left-6 sm:top-6 lg:left-10">
-            <span className="meta bg-ink/85 px-2 py-1 text-bone">Lanzamiento 014 · Nocturno</span>
-            <span className="meta hidden bg-lime px-2 py-1 text-ink sm:inline">Disponible</span>
+            <span className="meta bg-ink/85 px-2 py-1 text-bone">SWEET MAFIA</span>
+            <span className="meta hidden bg-lime px-2 py-1 text-ink sm:inline">Muy pronto</span>
           </div>
 
           <h1 className="display absolute bottom-0 left-0 z-10 translate-y-[0.05em] px-3 text-[19vw] text-bone sm:px-5 sm:text-[17vw] lg:px-8 lg:text-[min(11.5vw,190px)]">
@@ -36,9 +36,9 @@ export function Hero() {
         <div className="relative flex flex-col justify-between gap-10 border-line px-4 pb-8 pt-12 sm:px-6 lg:col-span-4 lg:border-l lg:px-8 lg:pb-10 lg:pt-8">
           <div className="hidden items-start justify-between lg:flex">
             <dl className="meta grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 text-smoke">
-              <dt>Lanzam.</dt><dd className="text-bone">014 / Nocturno</dd>
-              <dt>Fecha</dt><dd className="text-bone">12.12.2026</dd>
-              <dt>Piezas</dt><dd className="text-bone">04 referencias</dd>
+              <dt>Tienda</dt><dd className="text-bone">SWEET MAFIA</dd>
+              <dt>Envíos</dt><dd className="text-bone">Todo México</dd>
+              <dt>Pago</dt><dd className="text-bone">Mercado Pago</dd>
             </dl>
             <Monogram className="h-9 w-auto text-bone" />
           </div>

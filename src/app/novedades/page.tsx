@@ -19,7 +19,7 @@ export default async function NovedadesPage() {
   return (
     <div className="mx-auto max-w-[1680px] px-4 sm:px-6 lg:px-10">
       <header className="border-b border-line pb-8 pt-10 md:pt-14">
-        <p className="meta text-smoke">Lanzamientos 012 a 014</p>
+        <p className="meta text-smoke">Lanzamientos</p>
         <h1 className="display mt-3 text-[72px] sm:text-9xl lg:text-[180px]">Novedades</h1>
         <p className="mt-3 max-w-lg text-[16px] text-smoke">Cada lanzamiento tiene número, fecha y un número limitado de piezas. Cuando se termina, pasa al archivo.</p>
       </header>
@@ -44,12 +44,19 @@ export default async function NovedadesPage() {
         </section>
       ))}
 
-      <section className="pt-16">
+      {withProducts.length === 0 && newest.length === 0 && (
+        <section className="py-20">
+          <p className="display text-6xl md:text-8xl">Muy pronto.</p>
+          <p className="mt-4 max-w-md text-smoke">Estamos subiendo los productos. Vuelve en unos días.</p>
+        </section>
+      )}
+
+      {newest.length > 0 && <section className="pt-16">
         <SectionHeading title="Recién llegados" href="/shop?sort=newest" hrefLabel="Ver todo por fecha" />
         <div className="mt-6 grid grid-cols-2 gap-x-3 gap-y-10 md:gap-x-4 lg:grid-cols-4">
           {newest.map((p) => <ProductCard key={p.id} product={p} />)}
         </div>
-      </section>
+      </section>}
     </div>
   );
 }
