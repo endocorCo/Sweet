@@ -744,6 +744,68 @@ export const products: Product[] = [
 
   // ========================= ZONA TARGET
   {
+    id: "p-032",
+    slug: "labubu-have-a-seat",
+    sku: "SM-PM-LBHS",
+    name: "Labubu The Monsters Have a Seat",
+    shortName: "Labubu Have a Seat",
+    brand: "Pop Mart",
+    category: "zona-target",
+    price: 650,
+    tag: "NEW",
+    releasedAt: "2026-12-12",
+    featured: true,
+    images: [
+      { src: u("1747205817398-771a62326a18"), alt: "Labubu sentado en un sillón miniatura" },
+      { src: u("1750625565614-156eecb1dfeb"), alt: "Labubu de peluche color beige visto de frente" },
+    ],
+    stock: 12,
+    description:
+      "Labubu de la serie Have a Seat: cuerpo de peluche, cara de vinil y una pose sentada que lo deja perfecto en cualquier repisa o escritorio. Viene en caja sorpresa, así que no sabes cuál te toca hasta abrirla.",
+    details: ["Serie Have a Seat", "Cara de vinil y cuerpo de peluche", "Caja sorpresa (blind box)", "Aprox. 15 cm"],
+  },
+  {
+    id: "p-033",
+    slug: "labubu-coca-cola",
+    sku: "SM-PM-LBCC",
+    name: "Labubu The Monsters × Coca-Cola",
+    shortName: "Labubu Coca-Cola",
+    brand: "Pop Mart",
+    category: "zona-target",
+    price: 750,
+    tag: "EXCLUSIVE",
+    releasedAt: "2026-12-12",
+    featured: true,
+    images: [
+      { src: u("1750753137215-613388194187"), alt: "Labubu blanco sobre fondo rojo" },
+      { src: u("1750753137309-ff391a5379dd"), alt: "Labubu sentado en un cojín rojo" },
+    ],
+    stock: 8,
+    description:
+      "La colaboración de Labubu con Coca-Cola: los colores rojo y blanco de la marca en un Labubu de peluche con cara de vinil. De los más buscados de la temporada. Viene en caja sorpresa.",
+    details: ["Serie Coca-Cola", "Cara de vinil y cuerpo de peluche", "Caja sorpresa (blind box)", "Aprox. 17 cm"],
+  },
+  {
+    id: "p-034",
+    slug: "labubu-exciting-macaron",
+    sku: "SM-PM-LBMC",
+    name: "Labubu The Monsters Exciting Macaron",
+    shortName: "Labubu Exciting Macaron",
+    brand: "Pop Mart",
+    category: "zona-target",
+    price: 650,
+    tag: "BEST SELLER",
+    releasedAt: "2026-12-12",
+    images: [
+      { src: u("1758348620526-f24ce6f67826"), alt: "Labubu morado junto a la caja Exciting Macaron" },
+      { src: u("1750767303953-f0dca8a917ae"), alt: "Varios Labubu en colores pastel dentro de una canasta" },
+    ],
+    stock: 14,
+    description:
+      "La serie Exciting Macaron: Labubus en colores pastel inspirados en macarons, con cara de vinil y cuerpo de peluche. Cada caja trae un sabor sorpresa. Ideal para colgar en la bolsa o para la colección.",
+    details: ["Serie Exciting Macaron", "Cara de vinil y cuerpo de peluche", "Caja sorpresa (blind box)", "Aprox. 17 cm"],
+  },
+  {
     id: "p-028",
     slug: "zona-target-caja-misteriosa",
     sku: "SM-TG-MYST",
