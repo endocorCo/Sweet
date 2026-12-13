@@ -23,7 +23,7 @@ export function Newsletter() {
   if (state === "done") {
     return (
       <p className="flex items-center gap-2 border border-lime/40 px-4 py-4 text-[15px] text-lime" role="status">
-        <Check size={16} /> Listo. Te avisaremos antes de cada drop (registro de demostración).
+        <Check size={16} /> Listo. Te avisaremos antes de cada lanzamiento (registro de demostración).
       </p>
     );
   }

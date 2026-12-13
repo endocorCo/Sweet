@@ -37,7 +37,7 @@ export function OrderConfirmation() {
     return (
       <div className="mx-auto flex max-w-[1680px] flex-col items-start gap-6 px-4 py-24 sm:px-6 lg:px-10">
         <p className="display text-6xl md:text-8xl">No hay pedidos recientes.</p>
-        <Link href="/shop" className={buttonClass("solid")}>Ir al shop</Link>
+        <Link href="/shop" className={buttonClass("solid")}>Ir a la tienda</Link>
       </div>
     );
   }

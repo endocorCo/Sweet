@@ -11,7 +11,7 @@ export function LatestDrops({ drops }: { drops: DropWithProducts[] }) {
   const [lead, ...rest] = drops;
   return (
     <section className="mx-auto max-w-[1680px] px-4 pt-20 sm:px-6 md:pt-28 lg:px-10">
-      <SectionHeading index="03" title="Latest drops" kicker="Lanzamientos con número y fecha" href="/novedades" hrefLabel="Todas las novedades" />
+      <SectionHeading index="03" title="Últimos lanzamientos" kicker="Lanzamientos con número y fecha" href="/novedades" hrefLabel="Todas las novedades" />
 
       {/* Drop principal: composición editorial a sangre */}
       <article className="mt-6 grid gap-6 lg:grid-cols-12 lg:gap-0">
@@ -23,7 +23,7 @@ export function LatestDrops({ drops }: { drops: DropWithProducts[] }) {
         </Link>
         <div className="flex flex-col justify-between gap-8 lg:col-span-4 lg:pl-10">
           <div>
-            <p className="meta text-smoke">Drop {lead.number} · {formatDate(lead.date)}</p>
+            <p className="meta text-smoke">Lanzamiento {lead.number} · {formatDate(lead.date)}</p>
             <h3 className="display mt-3 text-7xl md:text-8xl">{lead.title}</h3>
             <p className="mt-4 max-w-sm text-[16px] leading-relaxed text-bone/75">{lead.subtitle}</p>
           </div>
@@ -42,7 +42,7 @@ export function LatestDrops({ drops }: { drops: DropWithProducts[] }) {
               </li>
             ))}
           </ul>
-          <ButtonLink href={lead.href} className="w-full">Descubrir el drop</ButtonLink>
+          <ButtonLink href={lead.href} className="w-full">Descubrir el lanzamiento</ButtonLink>
         </div>
       </article>
 
@@ -59,7 +59,7 @@ export function LatestDrops({ drops }: { drops: DropWithProducts[] }) {
                 <h3 className="display-md mt-2 text-3xl md:text-4xl">{d.title}</h3>
                 <p className="meta mt-2 text-smoke">{formatDate(d.date)} · {d.products.length} piezas</p>
                 <p className="mt-3 hidden text-[14px] leading-relaxed text-bone/70 lg:block">{d.subtitle}</p>
-                <span className="meta link-underline mt-4 inline-block">Ver drop</span>
+                <span className="meta link-underline mt-4 inline-block">Ver lanzamiento</span>
               </div>
             </Link>
           </article>

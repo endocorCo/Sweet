@@ -22,7 +22,7 @@ export const drops: Drop[] = [
   {
     id: "d-013",
     number: "013",
-    title: "Bear Market",
+    title: "Osos de colección",
     subtitle: "Be@rbricks a escala de escultura y blind boxes para empezar la colección.",
     date: "2026-12-05",
     image: { src: u("1776492909009-4e329aee08b7"), alt: "Cuadro y figuras de colección en una repisa" },
@@ -36,7 +36,7 @@ export const drops: Drop[] = [
   {
     id: "d-012",
     number: "012",
-    title: "House Codes",
+    title: "Hecho en casa",
     subtitle: "La línea propia de SWEET MAFIA: heavyweight, monograma bordado y tiradas cortas.",
     date: "2026-11-28",
     image: { src: u("1777455163879-92852416eb36"), alt: "Tres gorras apiladas sobre un banco" },

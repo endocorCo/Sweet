@@ -42,7 +42,7 @@ export default async function ProductPage({ params }: Params) {
     <>
       <div className="mx-auto max-w-[1680px] px-4 pt-6 sm:px-6 lg:px-10">
         <nav aria-label="Ruta" className="meta text-smoke">
-          <Link href="/" className="hover:text-bone">Inicio</Link> / <Link href="/shop" className="hover:text-bone">Shop</Link> /{" "}
+          <Link href="/" className="hover:text-bone">Inicio</Link> / <Link href="/shop" className="hover:text-bone">Tienda</Link> /{" "}
           <Link href={`/shop/${category.slug}`} className="hover:text-bone">{category.name}</Link> / <span className="text-bone">{product.shortName ?? product.name}</span>
         </nav>
 
@@ -97,7 +97,7 @@ export default async function ProductPage({ params }: Params) {
 
       {related.length > 0 && (
         <section className="mx-auto max-w-[1680px] px-4 pt-24 sm:px-6 lg:px-10">
-          <SectionHeading title="Completa el fit" href={`/shop/${category.slug}`} hrefLabel={`Más ${category.name}`} />
+          <SectionHeading title="Combínalo con" href={`/shop/${category.slug}`} hrefLabel={`Más ${category.name}`} />
           <div className="mt-6 grid grid-cols-2 gap-x-3 gap-y-10 md:gap-x-4 lg:grid-cols-4">
             {related.map((p) => <ProductCard key={p.id} product={p} />)}
           </div>

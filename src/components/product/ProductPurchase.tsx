@@ -1,13 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Check, Truck, RotateCcw, ShieldCheck } from "lucide-react";
+import { Check, Truck, RotateCcw, ShieldCheck, MessageCircle } from "lucide-react";
 import type { Product } from "@/types";
 import { AVAILABILITY_LABEL, availability, totalStock } from "@/lib/catalog";
 import { FREE_SHIPPING_FROM } from "@/lib/checkout";
 import { cx, formatPrice, formatPriceShort } from "@/lib/format";
 import { QuantityStepper } from "@/components/ui/QuantityStepper";
 import { useCart } from "@/components/cart/CartProvider";
+import { whatsappLink } from "@/lib/contact";
 
 export function ProductPurchase({ product }: { product: Product }) {
   const { addItem, lines } = useCart();
@@ -164,7 +165,7 @@ export function ProductPurchase({ product }: { product: Product }) {
               status === "sold_out" ? "bg-coal text-bone/40" : justAdded ? "bg-lime text-ink" : "bg-bone text-ink hover:bg-lime",
             )}
           >
-            {status === "sold_out" ? "Agotado" : justAdded ? (<><Check size={16} strokeWidth={2} /> Agregado</>) : "Add to cart"}
+            {status === "sold_out" ? "Agotado" : justAdded ? (<><Check size={16} strokeWidth={2} /> Agregado</>) : "Agregar al carrito"}
           </button>
         </div>
         {error && (
@@ -174,6 +175,15 @@ export function ProductPurchase({ product }: { product: Product }) {
         )}
         {inCart > 0 && !error && <p className="meta text-smoke">Ya tienes {inCart} en tu carrito con esta selección.</p>}
       </div>
+
+      <a
+        href={whatsappLink(`Hola SWEET MAFIA, me interesa: ${product.name}${size ? ` (talla ${size})` : ""}.`)}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="meta flex h-12 items-center justify-center gap-2 border border-line-strong text-[12px] text-bone transition-colors hover:border-lime hover:text-lime"
+      >
+        <MessageCircle size={16} strokeWidth={1.6} /> Preguntar por WhatsApp
+      </a>
 
       {/* Beneficios */}
       <ul className="grid grid-cols-1 gap-px border border-line bg-line text-[13px] sm:grid-cols-3">

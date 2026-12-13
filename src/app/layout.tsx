@@ -6,6 +6,7 @@ import { AddedToast } from "@/components/cart/AddedToast";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 
 export const metadata: Metadata = {
   title: {
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
     template: "%s · SWEET MAFIA",
   },
   description:
-    "SWEET MAFIA: Pokémon, sneakers, ropa, accesorios, coleccionables y Zona Target, curados desde México. Not made for everyone.",
+    "SWEET MAFIA: Pokémon, sneakers, ropa, accesorios, coleccionables y Zona Target, curados desde México. No es para cualquiera.",
   applicationName: "SWEET MAFIA",
   openGraph: { siteName: "SWEET MAFIA", locale: "es_MX", type: "website" },
 };
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
           <CartDrawer />
           <AddedToast />
+          <WhatsAppButton />
         </CartProvider>
       </body>
     </html>

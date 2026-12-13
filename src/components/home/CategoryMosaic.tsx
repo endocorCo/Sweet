@@ -18,7 +18,7 @@ const layout: Record<string, { cell: string; img: string; sizes: string }> = {
 export function CategoryMosaic({ categories }: { categories: Category[] }) {
   return (
     <section className="mx-auto max-w-[1680px] px-4 pt-20 sm:px-6 md:pt-28 lg:px-10">
-      <SectionHeading index="01" title="Shop by category" kicker="Seis mundos, un mismo criterio" href="/shop" hrefLabel="Todo el catálogo" />
+      <SectionHeading index="01" title="Compra por categoría" kicker="Seis mundos, un mismo criterio" href="/shop" hrefLabel="Todo el catálogo" />
       <div className="mt-6 grid grid-cols-2 gap-2 md:auto-rows-[minmax(220px,22vw)] md:grid-cols-12 md:gap-3 xl:auto-rows-[340px]">
         {categories.map((c, i) => {
           const l = layout[c.slug];

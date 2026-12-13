@@ -8,7 +8,7 @@ export default function NotFound() {
       <h1 className="display text-[96px] leading-[0.82] sm:text-[160px]">Esto ya<br />se agotó.</h1>
       <p className="max-w-md text-smoke">La página que buscas no existe o cambió de lugar.</p>
       <div className="flex flex-wrap gap-2">
-        <Link href="/shop" className={buttonClass("solid")}>Ir al shop</Link>
+        <Link href="/shop" className={buttonClass("solid")}>Ir a la tienda</Link>
         <Link href="/" className={buttonClass("outline")}>Inicio</Link>
       </div>
     </div>

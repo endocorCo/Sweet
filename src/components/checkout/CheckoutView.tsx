@@ -113,8 +113,8 @@ export function CheckoutView() {
     return (
       <div className="mx-auto flex max-w-[1680px] flex-col items-start gap-6 px-4 py-24 sm:px-6 lg:px-10">
         <p className="display text-6xl md:text-8xl">Nada que pagar.</p>
-        <p className="max-w-md text-smoke">Tu carrito está vacío. Agrega algo antes de continuar al checkout.</p>
-        <Link href="/shop" className={buttonClass("solid")}>Ir al shop</Link>
+        <p className="max-w-md text-smoke">Tu carrito está vacío. Agrega algo antes de continuar al pago.</p>
+        <Link href="/shop" className={buttonClass("solid")}>Ir a la tienda</Link>
       </div>
     );
   }
@@ -139,8 +139,8 @@ export function CheckoutView() {
   return (
     <div className="mx-auto max-w-[1680px] px-4 pt-10 sm:px-6 md:pt-14 lg:px-10">
       <div className="flex flex-col gap-3 border-b border-line pb-6 md:flex-row md:items-end md:justify-between">
-        <h1 className="display text-[64px] sm:text-8xl lg:text-[140px]">Checkout</h1>
-        <p className="meta flex items-center gap-2 pb-2 text-smoke"><Lock size={13} /> Checkout de demostración · No se realiza ningún cobro</p>
+        <h1 className="display text-[64px] sm:text-8xl lg:text-[140px]">Pago</h1>
+        <p className="meta flex items-center gap-2 pb-2 text-smoke"><Lock size={13} /> Pago de demostración · No se realiza ningún cobro</p>
       </div>
 
       <form onSubmit={onSubmit} noValidate className="mt-8 grid gap-12 lg:grid-cols-12">

@@ -8,7 +8,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
   title: "Novedades",
-  description: "Últimos drops y lanzamientos de SWEET MAFIA.",
+  description: "Últimos lanzamientos de SWEET MAFIA.",
 };
 
 export default async function NovedadesPage() {
@@ -19,9 +19,9 @@ export default async function NovedadesPage() {
   return (
     <div className="mx-auto max-w-[1680px] px-4 sm:px-6 lg:px-10">
       <header className="border-b border-line pb-8 pt-10 md:pt-14">
-        <p className="meta text-smoke">Drops 012 a 014</p>
+        <p className="meta text-smoke">Lanzamientos 012 a 014</p>
         <h1 className="display mt-3 text-[72px] sm:text-9xl lg:text-[180px]">Novedades</h1>
-        <p className="mt-3 max-w-lg text-[16px] text-smoke">Cada drop tiene número, fecha y un número limitado de piezas. Cuando se termina, pasa al archivo.</p>
+        <p className="mt-3 max-w-lg text-[16px] text-smoke">Cada lanzamiento tiene número, fecha y un número limitado de piezas. Cuando se termina, pasa al archivo.</p>
       </header>
 
       {withProducts.map((d, i) => (
@@ -29,7 +29,7 @@ export default async function NovedadesPage() {
           <div className={`grid gap-8 lg:grid-cols-12 ${i % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
             <div className="relative aspect-[4/3] overflow-hidden bg-coal lg:col-span-7 lg:aspect-[16/11]">
               <Image src={d.image.src} alt={d.image.alt} fill sizes="(min-width:1024px) 58vw, 100vw" className="object-cover" />
-              <span className="meta absolute left-4 top-4 bg-ink px-2 py-1">Drop {d.number}</span>
+              <span className="meta absolute left-4 top-4 bg-ink px-2 py-1">Lanzamiento {d.number}</span>
             </div>
             <div className="flex flex-col justify-end lg:col-span-5">
               <p className="display text-[120px] leading-[0.8] text-bone/15 md:text-[180px]">{d.number}</p>

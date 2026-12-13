@@ -199,10 +199,10 @@ export function CatalogView({ products, categories, category }: Props) {
       <div className="flex flex-col gap-4 border-b border-line pb-6 pt-10 md:flex-row md:items-end md:justify-between md:pt-14">
         <div>
           <nav aria-label="Ruta" className="meta text-smoke">
-            <Link href="/" className="hover:text-bone">Inicio</Link> / <Link href="/shop" className="hover:text-bone">Shop</Link>
+            <Link href="/" className="hover:text-bone">Inicio</Link> / <Link href="/shop" className="hover:text-bone">Tienda</Link>
             {current && <> / <span className="text-bone">{current.name}</span></>}
           </nav>
-          <h1 className="display mt-3 text-[64px] sm:text-8xl lg:text-[140px]">{current ? current.name : "Shop"}</h1>
+          <h1 className="display mt-3 text-[64px] sm:text-8xl lg:text-[140px]">{current ? current.name : "Tienda"}</h1>
           {current && <p className="mt-2 max-w-md text-[15px] text-smoke">{current.tagline}</p>}
         </div>
         <p className="meta text-smoke" aria-live="polite" data-testid="results-count">

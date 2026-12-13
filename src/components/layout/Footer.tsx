@@ -2,10 +2,11 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { LogoMark } from "@/components/brand/Logo";
 import { Newsletter } from "./Newsletter";
+import { WHATSAPP_DISPLAY, whatsappLink } from "@/lib/contact";
 
 const columns = [
   {
-    title: "Shop",
+    title: "Tienda",
     links: [
       { href: "/shop", label: "Todo el catálogo" },
       { href: "/shop/pokemon", label: "Pokémon" },
@@ -20,16 +21,17 @@ const columns = [
   {
     title: "Ayuda",
     links: [
-      { href: "/info/envios-y-devoluciones", label: "Shipping & Returns" },
-      { href: "/info/faq", label: "FAQ" },
-      { href: "/info/contacto", label: "Contact" },
-      { href: "/info/about", label: "About us" },
+      { href: "/info/envios-y-devoluciones", label: "Envíos y devoluciones" },
+      { href: "/info/faq", label: "Preguntas frecuentes" },
+      { href: "/info/contacto", label: "Contacto" },
+      { href: "/info/about", label: "Nosotros" },
     ],
   },
 ];
 
 // Reemplaza con las cuentas oficiales de la marca.
 const social = [
+  { href: whatsappLink(), label: `WhatsApp ${WHATSAPP_DISPLAY}` },
   { href: "https://www.instagram.com/", label: "Instagram" },
   { href: "https://www.tiktok.com/", label: "TikTok" },
 ];
@@ -39,7 +41,7 @@ export function Footer() {
     <footer className="mt-24 border-t border-line bg-ink md:mt-32">
       <div className="mx-auto grid max-w-[1680px] gap-12 px-4 pb-10 pt-14 sm:px-6 md:grid-cols-12 lg:px-10">
         <div className="md:col-span-5">
-          <p className="display text-5xl md:text-6xl">Drops primero.<br /><span className="text-lime">Sin spam.</span></p>
+          <p className="display text-5xl md:text-6xl">Lanzamientos<br />primero. <span className="text-lime">Sin spam.</span></p>
           <p className="mt-4 max-w-sm text-[15px] text-smoke">Lanzamientos, reposiciones y acceso anticipado. Un correo cuando importa, nunca por llenar.</p>
           <div className="mt-6 max-w-md">
             <Newsletter />

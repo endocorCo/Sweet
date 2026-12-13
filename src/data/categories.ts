@@ -18,7 +18,7 @@ export const categories: Category[] = [
   {
     slug: "ropa",
     name: "Ropa",
-    tagline: "Hoodies, playeras y capas que hablan bajito.",
+    tagline: "Sudaderas, playeras y capas que hablan bajito.",
     image: { src: u("1523398002811-999ca8dec234"), alt: "Hombre con chamarra junto a una pared" },
   },
   {

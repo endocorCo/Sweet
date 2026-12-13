@@ -117,7 +117,7 @@ export function CartDrawer() {
           <footer className="border-t border-line px-5 pb-5 pt-4 sm:px-6">
             <dl className="space-y-1.5 text-[14px]">
               <div className="flex justify-between"><dt className="text-smoke">Subtotal</dt><dd className="font-mono tabular-nums">{formatPriceShort(subtotal)}</dd></div>
-              <div className="flex justify-between"><dt className="text-smoke">Envío</dt><dd className="meta text-smoke">Se calcula en checkout</dd></div>
+              <div className="flex justify-between"><dt className="text-smoke">Envío</dt><dd className="meta text-smoke">Se calcula al pagar</dd></div>
               <div className="flex justify-between border-t border-line pt-2.5 text-base">
                 <dt className="font-medium">Total</dt>
                 <dd className="font-mono tabular-nums" data-testid="drawer-total">{formatPrice(subtotal)}</dd>

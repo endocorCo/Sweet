@@ -23,7 +23,7 @@ export function Manifesto() {
           <div className="grid gap-8 border-t border-bone/20 pt-8 sm:grid-cols-3">
             {[
               ["01", "Pocas piezas", "Elegimos menos referencias para que cada una valga la pena."],
-              ["02", "Drops con fecha", "Cada lanzamiento tiene número, día y fin. Sin restocks eternos."],
+              ["02", "Lanzamientos con fecha", "Cada lanzamiento tiene número, día y fin. Sin resurtidos eternos."],
               ["03", "Casa propia", "Nuestra línea SWEET MAFIA cierra cada colección."],
             ].map(([n, t, d]) => (
               <div key={n}>

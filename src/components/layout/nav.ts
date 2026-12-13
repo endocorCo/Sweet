@@ -1,5 +1,5 @@
 export const NAV_LINKS = [
-  { href: "/shop", label: "Shop" },
+  { href: "/shop", label: "Tienda" },
   { href: "/shop/pokemon", label: "Pokémon" },
   { href: "/shop/sneakers", label: "Sneakers" },
   { href: "/shop/ropa", label: "Ropa" },

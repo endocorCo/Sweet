@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ContactForm } from "@/components/layout/ContactForm";
 import { Accordion } from "@/components/ui/Accordion";
+import { WHATSAPP_DISPLAY, whatsappLink } from "@/lib/contact";
 
 export type InfoPage = { slug: string; title: string; kicker: string; body: React.ReactNode };
 
@@ -16,14 +17,14 @@ const faqs: [string, string][] = [
 export const infoPages: InfoPage[] = [
   {
     slug: "about",
-    title: "About us",
+    title: "Nosotros",
     kicker: "Quiénes somos",
     body: (
       <>
         <p className="display max-w-4xl text-5xl leading-[0.9] md:text-7xl">Una tienda para quien ya sabe lo que busca.</p>
         <div className="mt-10 grid max-w-4xl gap-8 text-[17px] leading-relaxed text-bone/80 md:grid-cols-2">
           <p>SWEET MAFIA nació de una obsesión compartida: los tenis que se agotan en minutos, las prendas que solo existen en una tirada y las piezas de colección que terminan en una repisa y no en una caja.</p>
-          <p>Curamos cada drop desde México con un criterio simple: menos referencias, mejor elegidas. Si está en la tienda es porque lo usaríamos nosotros. Si no, no entra.</p>
+          <p>Curamos cada lanzamiento desde México con un criterio simple: menos referencias, mejor elegidas. Si está en la tienda es porque lo usaríamos nosotros. Si no, no entra.</p>
         </div>
         <p className="meta mt-10 text-smoke">Este sitio es un proyecto de demostración.</p>
       </>
@@ -31,13 +32,14 @@ export const infoPages: InfoPage[] = [
   },
   {
     slug: "contacto",
-    title: "Contact",
-    kicker: "Contacto",
+    title: "Contacto",
+    kicker: "Escríbenos",
     body: (
       <div className="grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <p className="text-[17px] leading-relaxed text-bone/80">¿Dudas con un pedido, una talla o una colaboración? Escríbenos y te respondemos en horario de lunes a viernes, de 10:00 a 18:00.</p>
+          <p className="text-[17px] leading-relaxed text-bone/80">¿Dudas con un pedido, una talla o una colaboración? Mándanos WhatsApp o escríbenos aquí y te respondemos de lunes a viernes, de 10:00 a 18:00.</p>
           <dl className="meta mt-8 space-y-4 text-smoke">
+            <div><dt>WhatsApp</dt><dd className="mt-1"><a href={whatsappLink("Hola SWEET MAFIA, tengo una pregunta.")} target="_blank" rel="noopener noreferrer" className="link-underline normal-case tracking-normal text-lime">{WHATSAPP_DISPLAY}</a></dd></div>
             <div><dt>Correo</dt><dd className="mt-1 normal-case tracking-normal text-bone">hola@sweetmafia.example</dd></div>
             <div><dt>Horario</dt><dd className="mt-1 text-bone">L a V · 10:00 a 18:00</dd></div>
           </dl>
@@ -48,8 +50,8 @@ export const infoPages: InfoPage[] = [
   },
   {
     slug: "envios-y-devoluciones",
-    title: "Shipping & Returns",
-    kicker: "Envíos y devoluciones",
+    title: "Envíos y devoluciones",
+    kicker: "Cómo funciona",
     body: (
       <div className="grid max-w-5xl gap-12 md:grid-cols-2">
         <div>
@@ -71,8 +73,8 @@ export const infoPages: InfoPage[] = [
   },
   {
     slug: "faq",
-    title: "FAQ",
-    kicker: "Preguntas frecuentes",
+    title: "Preguntas frecuentes",
+    kicker: "Dudas comunes",
     body: (
       <div className="max-w-3xl border-t border-line">
         {faqs.map(([q, a], i) => (

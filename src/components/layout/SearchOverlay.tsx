@@ -9,7 +9,7 @@ import { products } from "@/data/products";
 import { matchesQuery } from "@/lib/catalog";
 import { cx, formatPriceShort } from "@/lib/format";
 
-const SUGGESTIONS = ["Jordan", "Hoodie", "Dunk", "Be@rbrick", "New Era", "SWEET MAFIA"];
+const SUGGESTIONS = ["Jordan", "Pokémon", "Sudadera", "Dunk", "Be@rbrick", "New Era", "SWEET MAFIA"];
 
 export function SearchOverlay({ open, onClose }: { open: boolean; onClose: () => void }) {
   const router = useRouter();

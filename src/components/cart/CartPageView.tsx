@@ -47,7 +47,7 @@ export function CartPageView() {
               <p className="display text-4xl">Resumen</p>
               <dl className="mt-6 space-y-2 text-[15px]">
                 <div className="flex justify-between"><dt className="text-smoke">Subtotal ({count})</dt><dd className="font-mono tabular-nums" data-testid="cart-subtotal">{formatPriceShort(subtotal)}</dd></div>
-                <div className="flex justify-between"><dt className="text-smoke">Envío</dt><dd className="meta text-smoke">{missing === 0 ? <span className="text-lime">Estándar gratis</span> : "Se calcula en checkout"}</dd></div>
+                <div className="flex justify-between"><dt className="text-smoke">Envío</dt><dd className="meta text-smoke">{missing === 0 ? <span className="text-lime">Estándar gratis</span> : "Se calcula al pagar"}</dd></div>
                 <div className="flex justify-between border-t border-line pt-3 text-lg">
                   <dt className="font-medium">Total</dt>
                   <dd className="font-mono tabular-nums" data-testid="cart-total">{formatPrice(subtotal)}</dd>
