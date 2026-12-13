@@ -71,3 +71,14 @@ export function Monogram({ className, accent = "#A3E635", title = "SWEET MAFIA" 
     </svg>
   );
 }
+
+/**
+ * Logotipo ilustrado (letras verdes escurriendo con contorno crema), fondo transparente.
+ * Proporción 733 × 614. Se dimensiona con la altura (h-*) o el ancho (w-*).
+ */
+export function LogoMark({ className, title = "SWEET MAFIA" }: Pick<Props, "className" | "title">) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src="/brand/sweet-mafia-logo.webp" alt={title} width={480} height={402} className={className} decoding="async" />
+  );
+}

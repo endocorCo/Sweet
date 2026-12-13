@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { Wordmark } from "@/components/brand/Logo";
+import { LogoMark } from "@/components/brand/Logo";
 import { Newsletter } from "./Newsletter";
 
 const columns = [
@@ -76,8 +76,8 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-[1680px] px-4 sm:px-6 lg:px-10">
-        <Wordmark className="w-full text-bone" accent="#176B43" />
+      <div className="mx-auto flex max-w-[1680px] justify-center px-4 py-6 sm:px-6 lg:px-10">
+        <LogoMark className="h-auto w-full max-w-[420px]" />
       </div>
 
       <div className="mx-auto flex max-w-[1680px] flex-col gap-2 px-4 py-6 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-10">

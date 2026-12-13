@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, Search, ShoppingBag } from "lucide-react";
-import { Wordmark } from "@/components/brand/Logo";
+import { LogoMark } from "@/components/brand/Logo";
 import { useCart } from "@/components/cart/CartProvider";
 import { cx } from "@/lib/format";
 import { NAV_LINKS, isActive } from "./nav";
@@ -71,8 +71,8 @@ export function Header() {
             <Menu size={22} strokeWidth={1.5} />
           </button>
 
-          <Link href="/" aria-label="SWEET MAFIA, ir al inicio" className="text-bone transition-colors hover:text-lime">
-            <Wordmark className="h-[15px] w-auto sm:h-[17px]" />
+          <Link href="/" aria-label="SWEET MAFIA, ir al inicio" className="shrink-0 transition-opacity hover:opacity-85">
+            <LogoMark className={cx("w-auto transition-[height] duration-300", scrolled ? "h-11" : "h-12 md:h-14")} />
           </Link>
 
           <nav aria-label="Principal" className="ml-6 hidden flex-1 items-center gap-7 lg:flex xl:gap-9">
