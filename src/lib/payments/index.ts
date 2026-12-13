@@ -1,4 +1,5 @@
 import { demoProvider } from "./demo";
+import { mercadoPagoProvider } from "./mercadopago";
 import type { PaymentProvider } from "./types";
 
 /**
@@ -22,9 +23,11 @@ import type { PaymentProvider } from "./types";
  */
 const providers: Record<string, PaymentProvider> = {
   demo: demoProvider,
-  // stripe: stripeProvider,        -> llama a /api/checkout y redirige a Stripe
-  // mercadopago: mercadoPagoProvider
+  mercadopago: mercadoPagoProvider,
 };
+
+/** true cuando se cobra de verdad (no demo). */
+export const PAYMENTS_LIVE = (process.env.NEXT_PUBLIC_PAYMENT_PROVIDER ?? "demo") === "mercadopago";
 
 export function getPaymentProvider(): PaymentProvider {
   const id = process.env.NEXT_PUBLIC_PAYMENT_PROVIDER ?? "demo";

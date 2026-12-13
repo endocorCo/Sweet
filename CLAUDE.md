@@ -32,7 +32,7 @@ npm run export     # versión estática en /out
 
 ### Catálogo de demostración
 - El catálogo es ficticio y debe seguir marcado como demostración: barra de anuncio (`AnnouncementBar`), footer, FAQ y About ya lo dicen. No quites esos avisos.
-- Productos, precios e inventario nuevos también son de demo. No se procesa ningún pago (proveedor `demo` en `src/lib/payments`).
+- Productos, precios e inventario nuevos también son de demo. Pagos: proveedor en `src/lib/payments`. Con `NEXT_PUBLIC_PAYMENT_PROVIDER=mercadopago` y `MERCADOPAGO_ACCESS_TOKEN` (variables de Vercel, nunca en el código) se cobra de verdad con Mercado Pago Checkout Pro vía `src/app/api/checkout/route.ts`, que recalcula precios y stock en el servidor. Sin esas variables el checkout queda en modo `demo`.
 - Las imágenes vienen de Unsplash (`images.unsplash.com/photo-<id>`) mediante el helper `u()` de cada archivo en `src/data` y el loader `src/lib/image-loader.ts`. Verifica que cualquier URL nueva responda 200.
 
 ## Estructura
@@ -57,7 +57,7 @@ src/
     checkout.ts           Envíos y estados de México
     format.ts             Formato MXN, fechas y cx()
     image-loader.ts       Loader de imágenes para el CDN
-    payments/             Proveedor de pago intercambiable (demo hoy; Stripe / Mercado Pago después)
+    payments/             Proveedor de pago: demo o Mercado Pago (ruta src/app/api/checkout)
     repositories/         Acceso a datos (hoy en memoria; mañana base de datos)
   types/                  Tipos de dominio (Product, CartLine, Drop...)
 tools/glyphs.py           Script para convertir texto de Archivo a paths SVG (logotipo)

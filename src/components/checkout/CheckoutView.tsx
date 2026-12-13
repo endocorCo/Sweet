@@ -9,13 +9,17 @@ import { useCart } from "@/components/cart/CartProvider";
 import { buttonClass } from "@/components/ui/ButtonLink";
 import { MX_STATES, SHIPPING_METHODS, type ShippingMethodId, shippingCost } from "@/lib/checkout";
 import { cx, formatPrice, formatPriceShort } from "@/lib/format";
-import { getPaymentProvider, type CustomerInfo, type PaymentMethodId } from "@/lib/payments";
+import { getPaymentProvider, PAYMENTS_LIVE, type CustomerInfo, type PaymentMethodId } from "@/lib/payments";
 
-const PAYMENT_METHODS: { id: PaymentMethodId; label: string; note: string; provider: string }[] = [
+const DEMO_PAYMENT_METHODS: { id: PaymentMethodId; label: string; note: string; provider: string }[] = [
   { id: "card", label: "Tarjeta de crédito o débito", note: "Visa, Mastercard y AMEX. Se captura en el formulario seguro del procesador.", provider: "Stripe" },
   { id: "mercadopago", label: "Mercado Pago", note: "Paga con tu cuenta, saldo o meses sin intereses.", provider: "Mercado Pago" },
   { id: "oxxo", label: "Efectivo en OXXO", note: "Recibes una referencia para pagar en tienda.", provider: "Stripe / Mercado Pago" },
 ];
+
+const PAYMENT_METHODS = PAYMENTS_LIVE
+  ? [{ id: "mercadopago" as const, label: "Mercado Pago", note: "Tarjeta de crédito o débito, saldo de Mercado Pago, meses sin intereses o efectivo en OXXO. Terminas el pago en la página segura de Mercado Pago.", provider: "Mercado Pago" }]
+  : DEMO_PAYMENT_METHODS;
 
 type Errors = Partial<Record<keyof CustomerInfo, string>>;
 
@@ -42,7 +46,7 @@ export function CheckoutView() {
   const [errors, setErrors] = useState<Errors>({});
   const [touched, setTouched] = useState(false);
   const [shipping, setShipping] = useState<ShippingMethodId>("standard");
-  const [payment, setPayment] = useState<PaymentMethodId>("card");
+  const [payment, setPayment] = useState<PaymentMethodId>(PAYMENT_METHODS[0].id);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [placed, setPlaced] = useState(false);
@@ -77,13 +81,10 @@ export function CheckoutView() {
         paymentMethod: payment,
         totals: { subtotal, shipping: ship, total },
       });
-      if (res.status === "redirect") {
-        window.location.href = res.url;
-        return;
-      }
       if (res.status === "error") throw new Error(res.message);
+      const orderId = res.status === "demo" ? res.orderId : ((res as { orderId?: string }).orderId ?? "");
       const order = {
-        id: res.orderId,
+        id: orderId,
         createdAt: new Date().toISOString(),
         customer: { fullName: customer.fullName, email: customer.email, city: customer.city, state: customer.state },
         lines,
@@ -96,9 +97,13 @@ export function CheckoutView() {
       } catch {
         /* ignore */
       }
+      if (res.status === "redirect") {
+        window.location.href = res.url;
+        return;
+      }
       setPlaced(true);
       clear();
-      router.push(`/checkout/confirmacion?order=${encodeURIComponent(res.orderId)}`);
+      router.push(`/checkout/confirmacion?order=${encodeURIComponent(orderId)}`);
     } catch (err) {
       setSubmitError(err instanceof Error ? err.message : "No pudimos procesar el pedido. Intenta de nuevo.");
       setSubmitting(false);
@@ -140,7 +145,7 @@ export function CheckoutView() {
     <div className="mx-auto max-w-[1680px] px-4 pt-10 sm:px-6 md:pt-14 lg:px-10">
       <div className="flex flex-col gap-3 border-b border-line pb-6 md:flex-row md:items-end md:justify-between">
         <h1 className="display text-[64px] sm:text-8xl lg:text-[140px]">Pago</h1>
-        <p className="meta flex items-center gap-2 pb-2 text-smoke"><Lock size={13} /> Pago de demostración · No se realiza ningún cobro</p>
+        <p className="meta flex items-center gap-2 pb-2 text-smoke"><Lock size={13} /> {PAYMENTS_LIVE ? "Pago seguro con Mercado Pago" : "Pago de demostración · No se realiza ningún cobro"}</p>
       </div>
 
       <form onSubmit={onSubmit} noValidate className="mt-8 grid gap-12 lg:grid-cols-12">
@@ -206,10 +211,10 @@ export function CheckoutView() {
                 </label>
               ))}
             </div>
-            <div className="mt-4 border border-dashed border-lime/40 p-4 text-[14px] leading-relaxed text-bone/80">
+            {!PAYMENTS_LIVE && <div className="mt-4 border border-dashed border-lime/40 p-4 text-[14px] leading-relaxed text-bone/80">
               <p className="meta mb-1 text-lime">Modo demostración</p>
               Esta tienda no está conectada a una pasarela de pago. Al confirmar se genera un pedido de prueba y <strong className="text-bone">no se realiza ningún cargo</strong>. Nunca se piden datos de tarjeta en esta página: al integrar Stripe o Mercado Pago, el pago se captura en su formulario seguro.
-            </div>
+            </div>}
           </section>
         </div>
 
@@ -250,9 +255,11 @@ export function CheckoutView() {
                 <p role="alert" className="meta mb-3 text-danger">Revisa los campos marcados antes de continuar.</p>
               )}
               <button type="submit" disabled={submitting} className={buttonClass("solid", "w-full justify-center disabled:opacity-60")}>
-                {submitting ? (<><Loader2 size={16} className="animate-spin" /> Procesando pedido demo</>) : "Confirmar pedido demo"}
+                {submitting
+                  ? (<><Loader2 size={16} className="animate-spin" /> {PAYMENTS_LIVE ? "Conectando con Mercado Pago" : "Procesando pedido demo"}</>)
+                  : PAYMENTS_LIVE ? `Pagar ${formatPrice(total)} con Mercado Pago` : "Confirmar pedido demo"}
               </button>
-              <p className="mt-3 text-[12px] leading-relaxed text-smoke">Al confirmar aceptas los términos de la tienda de demostración. No se realizará ningún cobro.</p>
+              <p className="mt-3 text-[12px] leading-relaxed text-smoke">{PAYMENTS_LIVE ? "Te llevamos a Mercado Pago para pagar. Nunca pedimos los datos de tu tarjeta en esta página." : "Al confirmar aceptas los términos de la tienda de demostración. No se realizará ningún cobro."}</p>
             </div>
           </div>
         </aside>
