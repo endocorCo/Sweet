@@ -63,7 +63,7 @@ export const infoPages: InfoPage[] = [
         </div>
         <div>
           <h2 className="display-md text-3xl">Cambios y devoluciones</h2>
-          <p className="mt-5 text-[15px] leading-relaxed text-bone/75">Tienes 15 días naturales desde que recibes tu pedido para solicitar un cambio o devolución. La pieza debe estar sin uso, con etiquetas y en su empaque original. Los collectibles abiertos y las blind boxes no aplican.</p>
+          <p className="mt-5 text-[15px] leading-relaxed text-bone/75">Tienes 15 días naturales desde que recibes tu pedido para solicitar un cambio o devolución. La pieza debe estar sin uso, con etiquetas y en su empaque original. Los coleccionables abiertos, los sobres de cartas abiertos y las blind boxes no aplican.</p>
           <Link href="/info/contacto" className="meta link-underline mt-5 inline-block">Solicitar un cambio</Link>
         </div>
       </div>

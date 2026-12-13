@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 import { ArrowUpRight, X } from "lucide-react";
 import { Monogram } from "@/components/brand/Logo";
 import { cx } from "@/lib/format";
-import { categories } from "@/data/categories";
 import { NAV_LINKS, isActive } from "./nav";
 
 export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
@@ -58,11 +57,11 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
           ))}
         </ul>
 
-        <p className="meta mt-8 text-smoke">Más categorías</p>
+        <p className="meta mt-8 text-smoke">Más</p>
         <ul className="mt-3 grid grid-cols-2 gap-2">
-          {categories.filter((c) => !["sneakers", "streetwear", "accesorios"].includes(c.slug)).map((c) => (
+          {[{ slug: "inicio", href: "/", name: "Inicio" }, { slug: "novedades", href: "/novedades", name: "Novedades" }].map((c) => (
             <li key={c.slug}>
-              <Link href={`/shop/${c.slug}`} onClick={onClose} className="flex items-center justify-between border border-line px-3 py-3 text-[14px]">
+              <Link href={c.href} onClick={onClose} className="flex items-center justify-between border border-line px-3 py-3 text-[14px]">
                 {c.name} <ArrowUpRight size={15} strokeWidth={1.5} />
               </Link>
             </li>

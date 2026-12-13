@@ -9,11 +9,11 @@ import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 
 export const metadata: Metadata = {
   title: {
-    default: "SWEET MAFIA · Sneakers, streetwear y artículos hype",
+    default: "SWEET MAFIA · Pokémon, sneakers, ropa y artículos hype",
     template: "%s · SWEET MAFIA",
   },
   description:
-    "SWEET MAFIA: sneakers, streetwear, accesorios y collectibles curados desde México. Not made for everyone.",
+    "SWEET MAFIA: Pokémon, sneakers, ropa, accesorios, coleccionables y Zona Target, curados desde México. Not made for everyone.",
   applicationName: "SWEET MAFIA",
   openGraph: { siteName: "SWEET MAFIA", locale: "es_MX", type: "website" },
 };

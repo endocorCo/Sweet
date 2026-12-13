@@ -1,10 +1,11 @@
 export const NAV_LINKS = [
-  { href: "/", label: "Inicio" },
   { href: "/shop", label: "Shop" },
+  { href: "/shop/pokemon", label: "Pokémon" },
   { href: "/shop/sneakers", label: "Sneakers" },
-  { href: "/shop/streetwear", label: "Streetwear" },
+  { href: "/shop/ropa", label: "Ropa" },
   { href: "/shop/accesorios", label: "Accesorios" },
-  { href: "/novedades", label: "Novedades" },
+  { href: "/shop/coleccionables", label: "Coleccionables" },
+  { href: "/shop/zona-target", label: "Zona Target" },
 ] as const;
 
 export const isActive = (pathname: string, href: string) =>

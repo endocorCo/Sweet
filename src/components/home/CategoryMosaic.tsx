@@ -7,22 +7,23 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 /** Cada categoría tiene su propia composición dentro del mosaico. */
 const layout: Record<string, { cell: string; img: string; sizes: string }> = {
-  sneakers: { cell: "md:col-span-6 md:row-span-2", img: "object-[50%_55%]", sizes: "(min-width:768px) 50vw, 100vw" },
-  streetwear: { cell: "md:col-span-3 md:row-span-2", img: "object-[50%_30%]", sizes: "(min-width:768px) 25vw, 100vw" },
+  pokemon: { cell: "md:col-span-6 md:row-span-2", img: "object-[50%_40%]", sizes: "(min-width:768px) 50vw, 100vw" },
+  sneakers: { cell: "md:col-span-3 md:row-span-2", img: "object-[50%_55%]", sizes: "(min-width:768px) 25vw, 100vw" },
+  ropa: { cell: "md:col-span-3", img: "object-[50%_30%]", sizes: "(min-width:768px) 25vw, 50vw" },
   accesorios: { cell: "md:col-span-3", img: "object-[50%_25%]", sizes: "(min-width:768px) 25vw, 50vw" },
-  collectibles: { cell: "md:col-span-3", img: "object-center", sizes: "(min-width:768px) 25vw, 50vw" },
-  "hype-essentials": { cell: "md:col-span-12", img: "object-[50%_45%]", sizes: "100vw" },
+  coleccionables: { cell: "md:col-span-4", img: "object-center", sizes: "(min-width:768px) 33vw, 100vw" },
+  "zona-target": { cell: "md:col-span-8", img: "object-[50%_50%]", sizes: "(min-width:768px) 66vw, 100vw" },
 };
 
 export function CategoryMosaic({ categories }: { categories: Category[] }) {
   return (
     <section className="mx-auto max-w-[1680px] px-4 pt-20 sm:px-6 md:pt-28 lg:px-10">
-      <SectionHeading index="01" title="Shop by category" kicker="Cinco mundos, un mismo criterio" href="/shop" hrefLabel="Todo el catálogo" />
+      <SectionHeading index="01" title="Shop by category" kicker="Seis mundos, un mismo criterio" href="/shop" hrefLabel="Todo el catálogo" />
       <div className="mt-6 grid grid-cols-2 gap-2 md:auto-rows-[minmax(220px,22vw)] md:grid-cols-12 md:gap-3 xl:auto-rows-[340px]">
         {categories.map((c, i) => {
           const l = layout[c.slug];
-          const wide = c.slug === "hype-essentials";
-          const big = c.slug === "sneakers";
+          const wide = c.slug === "zona-target";
+          const big = c.slug === "pokemon";
           return (
             <Link
               key={c.slug}
@@ -30,7 +31,7 @@ export function CategoryMosaic({ categories }: { categories: Category[] }) {
               className={cx(
                 "group relative overflow-hidden bg-coal",
                 big ? "col-span-2 aspect-[4/5] md:aspect-auto" : wide ? "col-span-2 aspect-[16/9] md:aspect-auto" : "col-span-1 aspect-[3/4] md:aspect-auto",
-                c.slug === "streetwear" && "col-span-2 aspect-[4/5] sm:col-span-1 sm:aspect-[3/4] md:aspect-auto",
+                (c.slug === "sneakers" || c.slug === "coleccionables") && "col-span-2 aspect-[4/5] sm:col-span-1 sm:aspect-[3/4] md:aspect-auto",
                 l.cell,
               )}
             >

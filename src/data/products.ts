@@ -224,7 +224,7 @@ export const products: Product[] = [
     ],
   },
 
-  // ========================= STREETWEAR
+  // ========================= ROPA
   {
     id: "p-008",
     slug: "essentials-pullover-hoodie-wood",
@@ -232,7 +232,7 @@ export const products: Product[] = [
     name: "Essentials Pullover Hoodie Wood",
     shortName: "Essentials Hoodie Wood",
     brand: "Fear of God Essentials",
-    category: "streetwear",
+    category: "ropa",
     price: 2890,
     tag: "BEST SELLER",
     releasedAt: "2026-10-10",
@@ -260,7 +260,7 @@ export const products: Product[] = [
     name: "SWEET MAFIA Heavyweight Hoodie Ash",
     shortName: "Heavyweight Hoodie Ash",
     brand: "SWEET MAFIA",
-    category: "streetwear",
+    category: "ropa",
     price: 1890,
     tag: "NEW",
     releasedAt: "2026-12-06",
@@ -291,7 +291,7 @@ export const products: Product[] = [
     name: "SWEET MAFIA See You Tomorrow Hoodie",
     shortName: "See You Tomorrow Hoodie",
     brand: "SWEET MAFIA",
-    category: "streetwear",
+    category: "ropa",
     price: 2150,
     tag: "EXCLUSIVE",
     releasedAt: "2026-11-20",
@@ -318,7 +318,7 @@ export const products: Product[] = [
     name: "Carhartt WIP Chase T-Shirt Black",
     shortName: "Chase Tee Black",
     brand: "Carhartt WIP",
-    category: "streetwear",
+    category: "ropa",
     price: 990,
     releasedAt: "2026-05-14",
     images: [
@@ -344,7 +344,7 @@ export const products: Product[] = [
     name: "Alpha Industries MA-1 Bomber Black",
     shortName: "MA-1 Bomber Black",
     brand: "Alpha Industries",
-    category: "streetwear",
+    category: "ropa",
     price: 4590,
     releasedAt: "2026-10-28",
     featured: true,
@@ -453,7 +453,7 @@ export const products: Product[] = [
     ],
   },
 
-  // ========================= COLLECTIBLES
+  // ========================= COLECCIONABLES
   {
     id: "p-016",
     slug: "bearbrick-gold-hoops-400-set",
@@ -461,7 +461,7 @@ export const products: Product[] = [
     name: "Be@rbrick Gold Hoops 400% Set",
     shortName: "Be@rbrick Gold Hoops",
     brand: "Medicom Toy",
-    category: "collectibles",
+    category: "coleccionables",
     price: 8900,
     tag: "EXCLUSIVE",
     releasedAt: "2026-12-10",
@@ -487,7 +487,7 @@ export const products: Product[] = [
     name: "Be@rbrick 1000% Shadow Edition",
     shortName: "Be@rbrick Shadow 1000%",
     brand: "Medicom Toy",
-    category: "collectibles",
+    category: "coleccionables",
     price: 18500,
     releasedAt: "2026-10-01",
     images: [
@@ -512,7 +512,7 @@ export const products: Product[] = [
     name: "Designer Vinyl Blind Box Series 03",
     shortName: "Blind Box Series 03",
     brand: "Pop Mart",
-    category: "collectibles",
+    category: "coleccionables",
     price: 390,
     tag: "NEW",
     releasedAt: "2026-12-05",
@@ -531,7 +531,7 @@ export const products: Product[] = [
     ],
   },
 
-  // ========================= HYPE ESSENTIALS
+  // ========================= BÁSICOS (repartidos en sneakers, ropa y accesorios)
   {
     id: "p-019",
     slug: "nike-benassi-slide-black-volt",
@@ -539,7 +539,7 @@ export const products: Product[] = [
     name: "Nike Benassi Slide Black Volt",
     shortName: "Benassi Slide Volt",
     brand: "Nike",
-    category: "hype-essentials",
+    category: "sneakers",
     price: 790,
     releasedAt: "2026-03-18",
     images: [
@@ -564,7 +564,7 @@ export const products: Product[] = [
     name: "SWEET MAFIA Core Tee Bone",
     shortName: "Core Tee Bone",
     brand: "SWEET MAFIA",
-    category: "hype-essentials",
+    category: "ropa",
     price: 690,
     tag: "BEST SELLER",
     releasedAt: "2026-09-01",
@@ -595,7 +595,7 @@ export const products: Product[] = [
     name: "SWEET MAFIA Washed Dad Cap Smoke",
     shortName: "Washed Dad Cap Smoke",
     brand: "SWEET MAFIA",
-    category: "hype-essentials",
+    category: "accesorios",
     price: 650,
     releasedAt: "2026-08-22",
     images: [
@@ -620,7 +620,7 @@ export const products: Product[] = [
     name: "SWEET MAFIA Daypack 22L Black",
     shortName: "Daypack 22L Black",
     brand: "SWEET MAFIA",
-    category: "hype-essentials",
+    category: "accesorios",
     price: 1790,
     releasedAt: "2026-11-02",
     images: [
@@ -637,5 +637,189 @@ export const products: Product[] = [
       "Bolsillo frontal con zipper",
       "Capacidad de 22 L",
     ],
+  },
+
+  // ========================= POKÉMON
+  {
+    id: "p-023",
+    slug: "pokemon-tcg-sobre-scarlet-violet",
+    sku: "SM-PK-SOBR",
+    name: "Pokémon TCG Sobre Scarlet & Violet",
+    shortName: "Sobre Scarlet & Violet",
+    brand: "Pokémon TCG",
+    category: "pokemon",
+    price: 129,
+    tag: "BEST SELLER",
+    releasedAt: "2026-12-08",
+    featured: true,
+    images: [
+      { src: u("1647892591880-58c55fd726d8"), alt: "Montón de cartas de Pokémon apiladas" },
+      { src: u("1647893977168-6316f6c9ae44"), alt: "Pila de cartas con el logo de Pokémon" },
+    ],
+    stock: 120,
+    description:
+      "El sobre de siempre, la emoción de siempre. Diez cartas por sobre con al menos una carta holográfica o superior. Ideal para armar mazo, completar la colección o simplemente abrir en vivo.",
+    details: ["10 cartas por sobre", "Al menos 1 carta holo o superior", "Producto sellado", "Contenido aleatorio"],
+  },
+  {
+    id: "p-024",
+    slug: "pokemon-carta-charizard-v",
+    sku: "SM-PK-CHZV",
+    name: "Carta Charizard V",
+    shortName: "Charizard V",
+    brand: "Pokémon TCG",
+    category: "pokemon",
+    price: 2490,
+    tag: "EXCLUSIVE",
+    releasedAt: "2026-12-11",
+    featured: true,
+    images: [
+      { src: u("1781275370961-0bf285c4c3ce"), alt: "Carta de Charizard V sobre un caballete de madera" },
+      { src: u("1781275370193-cafcabd74fe4"), alt: "Carta de Charizard V en un caballete miniatura" },
+    ],
+    stock: 1,
+    description:
+      "La carta que todos quieren en la carpeta. Charizard V en condición near mint, revisada a mano y enviada en funda y toploader. Una sola pieza: cuando se va, se va.",
+    details: ["Condición near mint", "Incluye funda y toploader", "Pieza única", "Idioma: inglés"],
+  },
+  {
+    id: "p-025",
+    slug: "pokemon-lote-50-cartas",
+    sku: "SM-PK-LT50",
+    name: "Lote de 50 cartas Pokémon",
+    shortName: "Lote 50 cartas",
+    brand: "Pokémon TCG",
+    category: "pokemon",
+    price: 450,
+    tag: "NEW",
+    releasedAt: "2026-12-06",
+    images: [
+      { src: u("1613771404784-3a5686aa2be3"), alt: "Cartas de Pokémon de colores repartidas sobre una mesa" },
+      { src: u("1703023689733-6a4281149189"), alt: "Varias cartas de Pokémon sobre una mesa" },
+    ],
+    stock: 30,
+    description:
+      "Cincuenta cartas surtidas para empezar o engordar la colección: comunes, poco comunes y al menos tres holográficas. Sin repetidas dentro del mismo lote.",
+    details: ["50 cartas surtidas", "Mínimo 3 holográficas", "Sin repetidas por lote", "Contenido aleatorio"],
+  },
+  {
+    id: "p-026",
+    slug: "peluche-pikachu-30-cm",
+    sku: "SM-PK-PIKA",
+    name: "Peluche Pikachu 30 cm",
+    shortName: "Peluche Pikachu",
+    brand: "Pokémon Center",
+    category: "pokemon",
+    price: 590,
+    releasedAt: "2026-11-20",
+    images: [
+      { src: u("1777693484161-d7b53091eb54"), alt: "Peluches de Pikachu acomodados en repisas" },
+      { src: u("1768853099381-8519369bcb63"), alt: "Peluches de Snorlax, Pikachu y Charizard" },
+    ],
+    stock: 18,
+    description:
+      "El clásico que nunca falla. Pikachu de 30 cm, súper suave y con bordados en la cara para que dure años. Igual de bien en la repisa que en la cama.",
+    details: ["30 cm de alto", "Felpa suave", "Ojos y mejillas bordados", "Edad recomendada: 3+"],
+  },
+  {
+    id: "p-027",
+    slug: "peluche-umbreon-espeon",
+    sku: "SM-PK-UMES",
+    name: "Peluches Umbreon y Espeon",
+    shortName: "Umbreon y Espeon",
+    brand: "Pokémon Center",
+    category: "pokemon",
+    price: 1190,
+    tag: "NEW",
+    releasedAt: "2026-12-10",
+    images: [
+      { src: u("1775410631978-e80a29ae9e23"), alt: "Peluches de Umbreon y Espeon" },
+      { src: u("1771804359771-3e0598eb4c8f"), alt: "Peluche de Eevee en una repisa" },
+    ],
+    stock: 8,
+    description:
+      "El dúo de evoluciones de Eevee que más se pide. Set de dos peluches de 25 cm con detalles bordados. Tiraje corto en la demo.",
+    details: ["Set de 2 peluches", "25 cm cada uno", "Detalles bordados", "Edad recomendada: 3+"],
+  },
+
+  // ========================= ZONA TARGET
+  {
+    id: "p-028",
+    slug: "zona-target-caja-misteriosa",
+    sku: "SM-TG-MYST",
+    name: "Caja misteriosa Zona Target",
+    shortName: "Caja misteriosa",
+    brand: "Zona Target",
+    category: "zona-target",
+    price: 1500,
+    tag: "EXCLUSIVE",
+    releasedAt: "2026-12-12",
+    featured: true,
+    images: [
+      { src: u("1742037770612-2a3c1699c766"), alt: "Carrito de compras rojo en un pasillo" },
+      { src: u("1742037770503-d6251f5e4435"), alt: "Carrito de compras rojo dentro de la tienda" },
+    ],
+    stock: 15,
+    description:
+      "Una caja armada con hallazgos de Target en Estados Unidos: coleccionables, Pokémon, accesorios y algún exclusivo que no llega a México. El valor del contenido siempre supera el precio de la caja.",
+    details: ["De 4 a 6 artículos", "Valor del contenido mayor al precio", "Contenido sorpresa", "Traído de EE. UU."],
+  },
+  {
+    id: "p-029",
+    slug: "zona-target-funko-pop-exclusivo",
+    sku: "SM-TG-FNKO",
+    name: "Funko Pop! Exclusivo de Target",
+    shortName: "Funko Pop! exclusivo",
+    brand: "Funko",
+    category: "zona-target",
+    price: 690,
+    tag: "NEW",
+    releasedAt: "2026-12-09",
+    images: [
+      { src: u("1623295783032-6af0e569659e"), alt: "Figura Funko Pop dentro de su caja" },
+      { src: u("1782676194364-98ddde401958"), alt: "Figura Funko Pop de un superhéroe" },
+    ],
+    stock: 10,
+    description:
+      "Las ediciones que solo se venden en Target, con el sticker de exclusivo en la caja. Figura de vinil de 9.5 cm en caja con ventana, lista para la repisa.",
+    details: ["Figura de vinil de 9.5 cm", "Caja con ventana", "Sticker de exclusivo de Target", "Traído de EE. UU."],
+  },
+  {
+    id: "p-030",
+    slug: "zona-target-set-figuras-pokemon",
+    sku: "SM-TG-PKFG",
+    name: "Set de 6 figuras Pokémon (Target)",
+    shortName: "Set 6 figuras Pokémon",
+    brand: "Jazwares",
+    category: "zona-target",
+    price: 890,
+    releasedAt: "2026-11-30",
+    images: [
+      { src: u("1759919440171-cdbc6b2f3554"), alt: "Seis figuras de Pokémon en fila sobre madera" },
+      { src: u("1786919096418-42973094a74d"), alt: "Vitrina con figuras y peluches de Pokémon" },
+    ],
+    stock: 12,
+    description:
+      "Set de seis figuras de Pokémon que se encuentra en los pasillos de juguetes de Target. Figuras de 5 cm con pintura detallada, perfectas para exhibir o regalar.",
+    details: ["6 figuras de 5 cm", "Pintura detallada", "Empaque original", "Traído de EE. UU."],
+  },
+  {
+    id: "p-031",
+    slug: "zona-target-vaso-termico-40-oz",
+    sku: "SM-TG-VS40",
+    name: "Vaso térmico 40 oz edición Target",
+    shortName: "Vaso térmico 40 oz",
+    brand: "Stanley",
+    category: "zona-target",
+    price: 1190,
+    tag: "BEST SELLER",
+    releasedAt: "2026-11-25",
+    images: [
+      { src: u("1692411643820-86e678337b5b"), alt: "Persona sosteniendo un vaso térmico" },
+    ],
+    stock: 9,
+    description:
+      "El vaso de 40 oz que se agota cada vez que sale un color nuevo, en la edición que solo se consigue en Target. Acero inoxidable, asa y popote, y frío por horas.",
+    details: ["Capacidad de 40 oz (1.18 L)", "Acero inoxidable con doble pared", "Incluye tapa y popote", "Traído de EE. UU."],
   },
 ];

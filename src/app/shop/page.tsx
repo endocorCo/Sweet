@@ -6,7 +6,7 @@ import { getAllProducts, getCategories } from "@/lib/repositories/products";
 
 export const metadata: Metadata = {
   title: "Shop",
-  description: "Todo el catálogo de SWEET MAFIA: sneakers, streetwear, accesorios, collectibles y hype essentials.",
+  description: "Todo el catálogo de SWEET MAFIA: Pokémon, sneakers, ropa, accesorios, coleccionables y Zona Target.",
 };
 
 export default async function ShopPage() {

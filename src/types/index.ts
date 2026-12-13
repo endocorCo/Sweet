@@ -4,11 +4,12 @@
  */
 
 export type CategorySlug =
+  | "pokemon"
   | "sneakers"
-  | "streetwear"
+  | "ropa"
   | "accesorios"
-  | "collectibles"
-  | "hype-essentials";
+  | "coleccionables"
+  | "zona-target";
 
 export type ProductTag = "NEW" | "EXCLUSIVE" | "BEST SELLER";
 

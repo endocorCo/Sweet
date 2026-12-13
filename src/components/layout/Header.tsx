@@ -75,13 +75,13 @@ export function Header() {
             <LogoMark className={cx("w-auto transition-[height] duration-300", scrolled ? "h-11" : "h-12 md:h-14")} />
           </Link>
 
-          <nav aria-label="Principal" className="ml-6 hidden flex-1 items-center gap-7 lg:flex xl:gap-9">
+          <nav aria-label="Principal" className="ml-4 hidden flex-1 items-center gap-5 lg:flex xl:ml-6 xl:gap-8">
             {NAV_LINKS.map((l) => (
               <Link
                 key={l.href}
                 href={l.href}
                 aria-current={isActive(pathname, l.href) ? "page" : undefined}
-                className={cx("meta link-underline py-1 text-[12px]", isActive(pathname, l.href) ? "text-bone" : "text-bone/65 hover:text-bone")}
+                className={cx("meta link-underline whitespace-nowrap py-1 text-[12px]", isActive(pathname, l.href) ? "text-bone" : "text-bone/65 hover:text-bone")}
               >
                 {l.label}
               </Link>

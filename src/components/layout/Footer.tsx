@@ -8,11 +8,13 @@ const columns = [
     title: "Shop",
     links: [
       { href: "/shop", label: "Todo el catálogo" },
+      { href: "/shop/pokemon", label: "Pokémon" },
       { href: "/shop/sneakers", label: "Sneakers" },
-      { href: "/shop/streetwear", label: "Streetwear" },
+      { href: "/shop/ropa", label: "Ropa" },
       { href: "/shop/accesorios", label: "Accesorios" },
-      { href: "/shop/collectibles", label: "Collectibles" },
-      { href: "/shop/hype-essentials", label: "Hype Essentials" },
+      { href: "/shop/coleccionables", label: "Coleccionables" },
+      { href: "/shop/zona-target", label: "Zona Target" },
+      { href: "/novedades", label: "Novedades" },
     ],
   },
   {
@@ -70,7 +72,7 @@ export function Footer() {
               ))}
             </ul>
             <p className="mt-8 max-w-[220px] text-[13px] leading-relaxed text-smoke">
-              SWEET MAFIA es una tienda de artículos hype: sneakers, streetwear, accesorios y piezas de colección, curados desde México.
+              SWEET MAFIA es una tienda de artículos hype: Pokémon, sneakers, ropa, accesorios, coleccionables y exclusivos de Target, curados desde México.
             </p>
           </div>
         </div>

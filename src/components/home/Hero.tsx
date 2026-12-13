@@ -56,7 +56,7 @@ export function Hero() {
 
           <div className="max-w-md">
             <p className="text-[17px] leading-relaxed text-bone/85 md:text-lg">
-              Sneakers, streetwear y piezas de colección elegidas una por una. Tiradas cortas, sin restock garantizado.
+              Pokémon, sneakers, ropa y piezas de colección elegidas una por una. Tiradas cortas, sin restock garantizado.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               <ButtonLink href="/shop" className="min-w-[200px]">Shop now</ButtonLink>
