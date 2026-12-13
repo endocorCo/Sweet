@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ContactForm } from "@/components/layout/ContactForm";
 import { Accordion } from "@/components/ui/Accordion";
-import { WHATSAPP_DISPLAY, whatsappLink } from "@/lib/contact";
 
 export type InfoPage = { slug: string; title: string; kicker: string; body: React.ReactNode };
 
@@ -37,9 +36,8 @@ export const infoPages: InfoPage[] = [
     body: (
       <div className="grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <p className="text-[17px] leading-relaxed text-bone/80">¿Dudas con un pedido, una talla o una colaboración? Mándanos WhatsApp o escríbenos aquí y te respondemos de lunes a viernes, de 10:00 a 18:00.</p>
+          <p className="text-[17px] leading-relaxed text-bone/80">¿Dudas con un pedido, una talla o una colaboración? Escríbenos aquí y te respondemos de lunes a viernes, de 10:00 a 18:00.</p>
           <dl className="meta mt-8 space-y-4 text-smoke">
-            <div><dt>WhatsApp</dt><dd className="mt-1"><a href={whatsappLink("Hola SWEET MAFIA, tengo una pregunta.")} target="_blank" rel="noopener noreferrer" className="link-underline normal-case tracking-normal text-lime">{WHATSAPP_DISPLAY}</a></dd></div>
             <div><dt>Correo</dt><dd className="mt-1 normal-case tracking-normal text-bone">hola@sweetmafia.example</dd></div>
             <div><dt>Horario</dt><dd className="mt-1 text-bone">L a V · 10:00 a 18:00</dd></div>
           </dl>

@@ -69,4 +69,3 @@ tools/glyphs.py           Script para convertir texto de Archivo a paths SVG (lo
 - Los filtros del catálogo viven en la URL; mantenlos compartibles.
 - Todos los textos de la UI van en español (botones, títulos, etiquetas, menú). Se quedan en inglés solo nombres de marcas y modelos de producto.
 - Secciones de la tienda: Pokémon, Sneakers, Ropa, Accesorios, Coleccionables y Zona Target (`src/data/categories.ts`).
-- WhatsApp de la tienda: `src/lib/contact.ts` (botón flotante, contacto, footer y ficha de producto lo leen de ahí).

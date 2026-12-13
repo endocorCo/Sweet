@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { LogoMark } from "@/components/brand/Logo";
 import { Newsletter } from "./Newsletter";
-import { WHATSAPP_DISPLAY, whatsappLink } from "@/lib/contact";
 
 const columns = [
   {
@@ -31,7 +30,6 @@ const columns = [
 
 // Reemplaza con las cuentas oficiales de la marca.
 const social = [
-  { href: whatsappLink(), label: `WhatsApp ${WHATSAPP_DISPLAY}` },
   { href: "https://www.instagram.com/", label: "Instagram" },
   { href: "https://www.tiktok.com/", label: "TikTok" },
 ];

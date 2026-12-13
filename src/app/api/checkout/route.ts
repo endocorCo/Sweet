@@ -10,7 +10,7 @@ import type { CheckoutPayload, CheckoutResult } from "@/lib/payments/types";
  */
 export async function POST(req: Request) {
   const token = process.env.MERCADOPAGO_ACCESS_TOKEN;
-  if (!token) return fail("Los pagos todavía no están activados. Escríbenos por WhatsApp para completar tu compra.", 503);
+  if (!token) return fail("Los pagos todavía no están activados. Intenta más tarde.", 503);
 
   let body: CheckoutPayload;
   try {

@@ -88,7 +88,7 @@ export function OrderConfirmation() {
     },
     approved: {
       kicker: "Pago aprobado",
-      body: <>Recibimos tu pago del pedido <span className="font-mono text-bone">{order.id}</span>. Te escribimos por WhatsApp o correo para coordinar el envío.</>,
+      body: <>Recibimos tu pago del pedido <span className="font-mono text-bone">{order.id}</span>. Te escribimos por correo para coordinar el envío.</>,
       state: "Pagado",
       totalLabel: "Total pagado",
     },
